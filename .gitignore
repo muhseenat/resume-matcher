@@ -1,0 +1,60 @@
+# ========================
+# Node.js
+# ========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ========================
+# Environment files
+# ========================
+.env
+.env.*
+!.env.example
+
+# ========================
+# Build outputs
+# ========================
+dist/
+build/
+out/
+coverage/
+
+# ========================
+# Logs
+# ========================
+logs/
+*.log
+
+# ========================
+# OS / Editor files
+# ========================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ========================
+# TypeScript
+# ========================
+*.tsbuildinfo
+
+# ========================
+# React / Next.js
+# ========================
+.next/
+.cache/
+
+# ========================
+# Temporary files
+# ========================
+tmp/
+temp/
+resume.pdf
+sample_jd.pdf
+test-job-description.pdf
+test-resume.pdf
+test-upload.sh
